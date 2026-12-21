@@ -1,20 +1,21 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2306102c'/%3E%3Cpath stroke='%2393c9ff' stroke-width='5' stroke-linecap='round' d='M16 6v20M7.34 11l17.32 10m0-10L7.34 21'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23ffe5a0'/%3E%3C/svg%3E"><title>Lexi Flora · English Dictionary</title><meta name="description" content="Explore an English dictionary of more than 147,000 entries in a meadow of ASCII flowers."><meta name="theme-color" content="#040919">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2306102c'/%3E%3Cpath stroke='%2393c9ff' stroke-width='5' stroke-linecap='round' d='M16 6v20M7.34 11l17.32 10m0-10L7.34 21'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23ffe5a0'/%3E%3C/svg%3E"><meta name="author" content="Yashraj"><title>Lexi Flora · English Dictionary</title><meta name="description" content="Explore an English dictionary of more than 147,000 entries in a meadow of ASCII flowers."><meta name="theme-color" content="#040919">
 <style>
 html{--ring:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='8.5' fill='none' stroke='%23041128' stroke-opacity='.84' stroke-width='3.2'/%3E%3Ccircle cx='12' cy='12' r='8.5' fill='none' stroke='%23fffdf3' stroke-width='1.6'/%3E%3C/svg%3E") 12 12,crosshair}
 *{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#040919;color:#f2f6ff;font:16px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 canvas,#veil{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-#scene{touch-action:none;pointer-events:auto;cursor:var(--ring)}#scene:active{cursor:var(--ring)}#veil{background:radial-gradient(ellipse 80% 84% at center,transparent 46%,#01051a74),radial-gradient(ellipse 440px 148px at 8% 2%,#020821bc,transparent),linear-gradient(180deg,#0713333d,transparent 32%,transparent 84%,#050c2129);transition:opacity .5s}
+#scene{touch-action:none;pointer-events:auto;cursor:var(--ring)}#scene:active{cursor:var(--ring)}#veil{background:radial-gradient(ellipse 80% 84% at center,transparent 46%,#01051a74),radial-gradient(ellipse 280px 132px at 97% 3%,#01051cbf,transparent),radial-gradient(ellipse 440px 148px at 8% 2%,#020821bc,transparent),linear-gradient(180deg,#0713333d,transparent 32%,transparent 84%,#050c2129);transition:opacity .5s}
 button,input{color:inherit;font:inherit;background:none;border:0;padding:0;min-width:0}button{cursor:var(--ring);transition:background .3s,color .3s,opacity .35s}button:focus-visible,input:focus-visible{outline:2px solid #9fdcff;outline-offset:4px}svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 
 header,footer{position:absolute;pointer-events:none;user-select:none}
-header{top:max(24px,env(safe-area-inset-top));left:clamp(22px,3vw,58px)}
-h1{margin:0;width:clamp(190px,21vw,306px)}
+header{top:max(14px,env(safe-area-inset-top));left:clamp(24px,2.6vw,56px);right:clamp(24px,2.6vw,56px);display:flex;justify-content:space-between;align-items:center}
+.signature{font:600 clamp(17px,1.6vw,25px)/1 Georgia,"Times New Roman",serif;letter-spacing:.21em;margin-right:-.21em;color:#fff8ee;text-shadow:0 2px 5px #020418,0 0 12px #010316,0 0 26px #00031d}
+h1{margin:0;width:clamp(205px,18vw,288px)}
 h1 svg{display:block;width:100%;height:auto;stroke:none;fill:none;overflow:visible;filter:drop-shadow(0 2px 4px #01051f) drop-shadow(0 0 11px #000624)}
 footer{inset:auto 0 0;text-align:center;padding:48px 0 max(24px,env(safe-area-inset-bottom));background:linear-gradient(transparent,#010720ae)}
-footer p{margin:0;font:500 10px/1.5 -apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:.17em;color:#e2ecff;text-transform:uppercase;text-shadow:0 1px 4px #01051c}
-footer a{pointer-events:auto;color:inherit;text-decoration:none}footer a:hover{text-decoration:underline}footer span{color:#bfdaff;font-size:14px;margin:0 10px}
-@media(max-width:560px){header{top:max(18px,env(safe-area-inset-top));left:17px}h1{width:175px}footer p{font-size:9px;letter-spacing:.05em;text-transform:none}footer span{margin:0 4px}}
+footer p{margin:0;color:#ebf1ff;font:italic 16px/1.4 Baskerville,Georgia,serif;letter-spacing:.02em;text-shadow:0 1px 4px #01051c,0 0 12px #01051c}
+footer strong{color:#fff9ed;font:normal 18px/1.4 Baskerville,Georgia,serif;letter-spacing:.01em}
+@media(max-width:560px){header{top:max(12px,env(safe-area-inset-top));left:17px;right:19px}h1{width:min(46vw,184px)}.signature{font-size:15px;letter-spacing:.17em}footer p{font-size:15px}footer strong{font-size:17px}}
 @media(max-height:440px){header{top:8px}h1{width:155px}footer{padding:14px 0 8px}}
 body:not([data-view=field]) header,body:not([data-view=field]) footer,body:not([data-view=field]) main{visibility:hidden;opacity:0;pointer-events:none}
 body:not([data-view=field]) #veil{opacity:.12}
@@ -88,34 +89,50 @@ a,button,select,.credits summary{cursor:var(--ring)}
 <body data-view="field">
 <canvas id="scene" aria-label="ASCII flower meadow. Drag or use the arrow keys to navigate. E raises the view and Q lowers it. Select a flower to open its entry, then tap the flower again or press Escape to return."></canvas><div id="veil"></div>
 <header>
-<h1 aria-label="Lexi Flora"><svg viewBox="-10 -17 363 76" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<h1 aria-label="Lexiflora"><svg viewBox="-3 -6 316 104" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
 <defs>
- <path id="letterL" d="M0 1H21V3Q15 3 15 7V36Q15 39 18 39C27 39 30 34 33 26L35 27L32 42H0V40Q5 40 5 35V7Q5 3 0 3Z"/>
- <g id="blossom"><path id="petal" d="M0 0Q-6-8 0-10Q6-8 0 0" fill="currentColor"/>
- <use href="#petal" transform="rotate(60)"/><use href="#petal" transform="rotate(120)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(240)"/><use href="#petal" transform="rotate(300)"/><circle r="2.4" fill="#fff2ae"/></g>
+  <g id="bloom"><path id="petal" d="M0 0C-8-9-1-14 1-11Q6-9 0 0" fill="currentColor"/>
+    <use href="#petal" transform="rotate(60)"/><use href="#petal" transform="rotate(120)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(240)"/><use href="#petal" transform="rotate(300)"/><circle r="2.3" fill="#ffe9a8"/>
+  </g>
 </defs>
-<g fill="#fff9ed" fill-rule="evenodd">
- <use href="#letterL"/>
- <path transform="translate(37)" d="M0 1H33L34 14H32Q29 4 20 4H15V19H18Q25 19 25 12H27V29H25Q25 22 18 22H15V36Q15 39 19 39C28 39 31 35 34 27L36 28L33 42H0V40Q5 40 5 35V7Q5 3 0 3Z"/>
- <path transform="translate(73)" d="M0 1H21V3Q15 3 18 8L24 17L30 8Q33 3 27 3V1H43V3Q38 3 33 10L26 20L36 35Q39 40 44 40V42H21V40Q28 40 25 35L18 25L11 35Q8 40 15 40V42H-1V40Q3 40 8 34L16 22L6 7Q4 3 0 3Z"/>
- <path transform="translate(118)" d="M0 1H20V3Q15 3 15 7V36Q15 40 20 40V42H0V40Q5 40 5 36V7Q5 3 0 3Z"/>
- <path transform="translate(153)" d="M0 1H34L35 15H33Q30 4 21 4H15V20H19Q26 20 26 12H28V31H26Q26 23 19 23H15V35Q15 40 22 40V42H0V40Q5 40 5 35V7Q5 3 0 3Z"/>
- <use href="#letterL" x="190"/>
- <path transform="translate(223)" d="M21 0C48 0 48 43 21 43C-7 43-7 0 21 0M21 3C7 3 8 40 21 40C34 40 34 3 21 3"/>
- <path transform="translate(265)" d="M0 1H19C43 1 41 19 27 22C37 24 34 40 44 40V42H37C22 43 28 23 18 23H15V36Q15 40 20 40V42H0V40Q5 40 5 36V7Q5 3 0 3M15 4V20H18C30 20 29 4 18 4Z"/>
- <path transform="translate(305)" d="M0 42V40Q4 40 7 33L20 0H24L38 35Q40 40 44 40V42H23V40Q29 40 27 35L25 29H12L10 35Q8 40 15 40V42ZM13 26H24L18.5 11Z"/>
+<g transform="rotate(-4 150 50)">
+<g stroke="#fffaef" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" fill="#fffaef">
+ <!-- The initial L and its returning hairline. -->
+ <path d="M22 39C-4 24 49-4 73 4C98 12 58 41 19 45C62 39 93 11 72 6C48 0 5 26 23 38Z"/>
+ <path d="M83 6C54-9 41 70 11 70C-8 70 7 48 34 62C56 74 66 90 94 76C66 95 48 73 31 65C3 51-3 73 15 68C36 61 51-14 83 6Z"/>
+ <!-- e -->
+ <path d="M45 61C64 56 79 36 68 39C56 42 41 67 55 67C65 67 77 52 82 46C62 73 44 74 45 61C46 48 66 32 71 39C77 48 56 59 45 61Z"/>
+ <!-- x -->
+ <path d="M75 51C87 34 92 36 93 44C94 56 89 80 112 52C93 77 86 69 87 57L88 45C89 36 82 42 75 51Z"/>
+ <path d="M108 38C104 33 101 42 91 53C73 73 65 72 72 65C77 68 90 54 97 44C102 36 109 33 108 38Z"/>
+ <!-- i -->
+ <path d="M103 62L117 39L123 38C118 46 101 69 111 66Q117 65 134 45C118 66 98 77 103 62Z"/>
+ <!-- f -->
+ <path fill-rule="evenodd" d="M129 53C140 31 162-3 176 4C188 12 153 39 137 48C123 76 111 98 102 92C93 84 117 67 127 57ZM138 46C156 36 183 11 175 6C167 1 147 28 138 46ZM125 61C114 69 96 86 103 90C108 93 118 75 125 61Z"/>
+ <path fill="none" stroke-width="1.9" d="M117 50C131 43 149 51 174 40"/>
+ <!-- l -->
+ <path fill-rule="evenodd" d="M151 53C163 32 189-1 199 5C209 11 180 40 157 53C144 78 169 62 179 49C157 76 139 75 151 53ZM158 51C185 32 204 10 198 7C193 4 170 30 158 51Z"/>
+ <!-- o -->
+ <path fill-rule="evenodd" d="M194 38C178 38 158 66 175 68C192 70 211 37 194 38ZM194 40C205 40 187 70 177 66C170 63 188 39 194 40Z"/>
+ <path d="M194 42C190 40 189 49 198 50Q207 52 218 40Q197 59 194 42Z"/>
+ <!-- r -->
+ <path d="M197 64L215 39Q220 32 219 38L210 52C218 45 227 34 233 39C226 44 221 58 238 47C225 57 219 52 225 42C221 42 207 57 201 66L196 67Z"/>
+ <!-- a and the finishing stroke -->
+ <path fill-rule="evenodd" d="M254 45C258 26 224 43 222 61C221 75 238 66 249 51C238 70 250 80 284 45C259 70 233 84 262 38L256 39ZM252 44C255 31 229 53 228 62C227 75 252 51 252 44Z"/>
 </g>
-<g fill="none" stroke="#addbd3" stroke-width="1.25">
- <path d="M-3 42C-17 16 37 27 31 2M70 3C105-28 104 6 129-7M115 42C152 64 144 17 156 12M204 38Q207 23 218 16M243 31Q236 14 251 12M286 44Q304 59 323 39"/>
+<g fill="none" stroke="#c7e9da" stroke-width="1.25" stroke-linecap="round">
+ <path d="M14 58Q-2 38 15 18M8 39Q14 25 31 27M50 73Q78 86 92 78M263 62C293 40 278 31 302 24M282 45Q293 39 304 43"/>
 </g>
-<g fill="#addbd3"><path d="M17 23Q23 11 19 10Q14 12 17 23M24 19Q35 15 37 20Q31 24 24 19M88-5Q76-6 78-14Q87-13 88-5M106-5Q111-15 120-13Q117-5 106-5M145 31Q126 18 139 16Q144 18 145 31M144 35Q153 22 156 32Q153 36 144 35M210 27Q203 21 208 15Q212 18 210 27M243 29Q252 18 253 25Q250 31 243 29M309 48Q312 56 321 53Q318 47 309 48"/></g>
-<use href="#blossom" color="#91befc" transform="translate(30 3) scale(.92)"/>
-<use href="#blossom" color="#edb3d7" transform="translate(98 -6) scale(.7)"/>
-<use href="#blossom" color="#9caeff" transform="translate(143 39) scale(.9)"/>
-<use href="#blossom" color="#f8b6c2" transform="translate(219 14) scale(.75)"/>
-<use href="#blossom" color="#a0caff" transform="translate(242 17) scale(.65)"/>
-<use href="#blossom" color="#cfb4fe" transform="translate(303 47) scale(.6)"/>
+<g fill="#addbcb"><path d="M11 51Q-3 47 1 34Q10 38 11 51M11 34Q12 23 5 19Q0 27 11 34M16 30Q24 39 30 33Q26 27 16 30M61 78Q67 90 77 86Q73 79 61 78M277 53Q269 39 279 35Q282 40 277 53M286 43Q281 28 293 24Q294 36 286 43M288 42Q294 54 303 50Q302 42 288 42M295 30Q308 32 309 24Q303 22 295 30"/></g>
+<use href="#bloom" color="#aecaff" transform="translate(15 16) rotate(20) scale(.95)"/>
+<use href="#bloom" color="#f3bccf" transform="translate(33 26) scale(.54)"/>
+<use href="#bloom" color="#c1beff" transform="translate(91 77) scale(.5)"/>
+<use href="#bloom" color="#ffd3e2" transform="translate(126 28) rotate(12) scale(.62)"/>
+<use href="#bloom" color="#a6c9ff" transform="translate(302 21) scale(.82)"/>
+<use href="#bloom" color="#e5c0ff" transform="translate(305 43) scale(.5)"/>
+</g>
 </svg></h1>
+<span class="signature">DEATH</span>
 </header>
 <main>
 <form role="search">
@@ -123,7 +140,7 @@ a,button,select,.credits summary{cursor:var(--ring)}
 <input maxlength="90" autocomplete="off" autocapitalize="none" enterkeyhint="search" spellcheck="false" aria-label="Search your dictionary" placeholder="Search your dictionary" required>
 </form>
 </main>
-<footer><p>147,000+ offline <span aria-hidden="true">✧</span> Wiktionary via <a href="https://freedictionaryapi.com/" rel="noopener noreferrer" target="_blank">FreeDictionaryAPI.com</a></p></footer>
+<footer><p>Created by <strong>Yashraj</strong></p></footer>
 <div id="readingShade"></div>
 <section id="selected" aria-label="English dictionary" inert>
  <h2 aria-live="polite"></h2>
